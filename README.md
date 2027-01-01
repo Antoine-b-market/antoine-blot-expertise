@@ -24,6 +24,7 @@ Le dépôt est mis à jour à chaque publication : une modification faite ici se
 - [HTTP Codes and Website Redesigns: Getting Your Redirects Right](https://expertise.antoine-blot.com/en/technical/http-status-codes/) ([Markdown](expertise/en/technical/http-status-codes.md))
 - [Audit SEO : stopper une perte de trafic sans paniquer](https://expertise.antoine-blot.com/audit-et-mesure/audit-seo-stopper-perte-trafic/) ([Markdown](expertise/fr/audit-et-mesure/audit-seo-stopper-perte-trafic.md))
 - [Comment réaliser un audit SEO : guide complet en 4 axes](https://expertise.antoine-blot.com/audit-et-mesure/comment-realiser-un-audit-seo/) ([Markdown](expertise/fr/audit-et-mesure/comment-realiser-un-audit-seo.md))
+- [Intention de recherche : réussir sur google et dans l'IA](https://expertise.antoine-blot.com/contenu/intention-de-recherche/) ([Markdown](expertise/fr/contenu/intention-de-recherche.md))
 - [Mettre à jour un ancien article : le tri par gain et effort](https://expertise.antoine-blot.com/contenu/mettre-a-jour-un-ancien-article/) ([Markdown](expertise/fr/contenu/mettre-a-jour-un-ancien-article.md))
 - [Comment les IA choisissent leurs sources : les robots d'accès](https://expertise.antoine-blot.com/moteurs-ia/comment-les-ia-choisissent-leurs-sources/) ([Markdown](expertise/fr/moteurs-ia/comment-les-ia-choisissent-leurs-sources.md))
 - [GEO définition : le guide pour arbitrer vos investissements](https://expertise.antoine-blot.com/moteurs-ia/geo-definition/) ([Markdown](expertise/fr/moteurs-ia/geo-definition.md))
